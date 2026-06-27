@@ -1,0 +1,15 @@
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: green solid 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: red;
+    background-color: lightgray;
+
+}
+
+button:hover {
+    opacity: 0.8;
+    background-color: limegreen;
+}
